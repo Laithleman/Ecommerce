@@ -1,0 +1,106 @@
+/* الفوتر الرئيسي */
+#footer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 أعمدة بالديسكتوب */
+  gap: 20px;
+  padding: 40px 80px;
+  background-color: #f9f9f9;
+  text-align: left;
+}
+
+/* موبايل متوسط (تابلت) */
+@media (max-width: 768px) {
+  #footer {
+    grid-template-columns: 1fr 1fr; /* عمودين */
+    padding: 20px 40px; /* أصغر شوي */
+    text-align: center;
+  }
+
+  #footer .col {
+    align-items: center; /* خلي المحتوى بالنص */
+  }
+}
+
+/* موبايل صغير */
+@media (max-width: 480px) {
+  #footer {
+    grid-template-columns: 1fr; /* عمود واحد */
+    padding: 20px; /* تصغير البادينغ */
+    text-align: center;
+  }
+
+  #footer .col {
+    align-items: center;
+  }
+
+  #footer .row img {
+    width: 100px; /* تصغير صور المتاجر */
+  }
+
+  #footer .install img {
+    width: 150px; /* تصغير صورة الدفع */
+  }
+}
+
+/* اللوجو */
+.logo {
+  width: 90px;
+  height: 80px;
+}
+
+/* كل عمود */
+#footer .col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+/* الروابط */
+#footer .col a {
+  text-decoration: none;
+  color: #0073e6;
+  margin-bottom: 8px;
+  transition: 0.3s;
+}
+
+#footer .col a:hover {
+  color: #005bb5;
+}
+
+/* العناوين */
+#footer h4 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+/* الأيقونات */
+#footer .icon {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  justify-content: center;
+}
+
+#footer .icon i {
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#footer .icon i:hover {
+  color: #0073e6;
+}
+
+/* صور المتاجر */
+#footer .row {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+#footer .row img {
+  width: 120px;
+  cursor: pointer;
+}
